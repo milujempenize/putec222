@@ -1,0 +1,22 @@
+{
+  "name": "Puteche v3.0 - Fortnite Mobile Utility",
+  "short_name": "Puteche",
+  "description": "Advanced free utility for Fortnite Mobile with Aimbot, ESP, Zero Recoil & Anti-Detection.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090f",
+  "theme_color": "#38bdf8",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/gM2ntnDk/Screenshot-2026-07-01-153112.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/ZpJv7bW9/Screenshot-2026-07-01-153120.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
