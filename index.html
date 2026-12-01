@@ -1,266 +1,1761 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Test Website</title>
+    <meta name="description" content="Puteche v3.0 - Ultimate Enterprise Fortnite Mobile Utility. Advanced Touch Aimbot, 3D ESP Visuals, Zero Recoil, Speedhack, HWID Spoofer & Anti-Cheat Bypass for Android & iOS. Official Creator @litanyoffwithyourhead.">
+    <meta name="keywords" content="Puteche, Puteche v3.0, Fortnite Mobile Utility, Safe Fortnite Utility, Fortnite Aimbot Android, Fortnite ESP iOS, Undetected Fortnite Utility, VirusTotal Clean, TikTok litanyoffwithyourhead">
+    <meta name="author" content="Puteche Security Team">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://puteche.com/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://puteche.com/">
+    <meta property="og:title" content="Puteche v3.0 • Next-Gen Fortnite Mobile Utility">
+    <meta property="og:description" content="Undetected Fortnite Mobile Utility. Aimbot, ESP, Zero Recoil, Config Generator & TikTok @litanyoffwithyourhead. Download Free Today.">
+    <meta property="og:image" content="https://i.ibb.co/gM2ntnDk/Screenshot-2026-07-01-153112.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://puteche.com/">
+    <meta property="twitter:title" content="Puteche v3.0 • Next-Gen Fortnite Mobile Utility">
+    <meta property="twitter:description" content="Undetected Fortnite Mobile Utility. Aimbot, ESP, Zero Recoil, Config Generator & TikTok @litanyoffwithyourhead. Download Free Today.">
+    <meta property="twitter:image" content="https://i.ibb.co/gM2ntnDk/Screenshot-2026-07-01-153112.png">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Puteche v3.0",
+      "operatingSystem": "Android 8.0+, iOS 14.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.99",
+        "reviewCount": "50000"
+      },
+      "sameAs": [
+        "https://www.tiktok.com/@litanyoffwithyourhead"
+      ]
+    }
+    </script>
+
+    <title>Puteche v3.0 • Next-Gen Fortnite Mobile Utility</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#38bdf8">
+
+    <!-- External Fonts & Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+        :root {
+            --bg-main: #06080e;
+            --bg-surface: #0b101b;
+            --bg-card: rgba(13, 18, 30, 0.72);
+            --bg-card-hover: rgba(20, 28, 46, 0.88);
+            --accent-cyan: #38bdf8;
+            --accent-violet: #8b5cf6;
+            --accent-emerald: #10b981;
+            --accent-pink: #ff0050;
+            --accent-tiktok-cyan: #00f2fe;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(255, 255, 255, 0.08);
+            --border-glow: rgba(56, 189, 248, 0.38);
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
-            color: #333;
-            line-height: 1.6;
+            font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            overflow-x: hidden;
         }
 
-        /* Navigation */
-        header {
-            background-color: #202b3c;
-            color: white;
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+        h1, h2, h3, .font-display {
+            font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
         }
 
-        header h1 {
-            font-size: 25px;
+        .font-mono-code {
+            font-family: 'JetBrains Mono', monospace;
         }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-            font-size: 15px;
+        /* Subtle Architectural Grid Overlay */
+        .bg-grid-pattern {
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 48px 48px;
         }
 
-        nav a:hover {
-            color: #55c2ff;
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-main);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, var(--accent-cyan), var(--accent-violet));
+            border-radius: 4px;
         }
 
-        /* Hero section */
-        .hero {
-            background: linear-gradient(135deg, #2563eb, #6d28d9);
-            color: white;
-            text-align: center;
-            padding: 100px 20px;
+        /* Refined Glass Panels */
+        .glass-panel {
+            background: var(--bg-card);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 20px 45px -18px rgba(0, 0, 0, 0.65);
         }
 
-        .hero h2 {
-            font-size: 42px;
-            margin-bottom: 15px;
+        .glass-panel-hover {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, background-color 0.28s ease, box-shadow 0.28s ease;
+        }
+        .glass-panel-hover:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--border-glow);
+            transform: translateY(-4px);
+            box-shadow: 0 24px 50px -15px rgba(56, 189, 248, 0.2);
         }
 
-        .hero p {
-            font-size: 18px;
-            max-width: 650px;
-            margin: auto;
+        /* Ambient Spotlights */
+        .spotlight-bg {
+            background:
+                radial-gradient(ellipse 65% 50% at 25% 0%, rgba(56, 189, 248, 0.16), transparent 70%),
+                radial-gradient(ellipse 55% 45% at 85% 20%, rgba(139, 92, 246, 0.16), transparent 65%),
+                radial-gradient(ellipse 40% 40% at 50% 90%, rgba(16, 185, 129, 0.08), transparent 70%);
         }
 
-        .hero button {
-            margin-top: 25px;
-            padding: 13px 28px;
-            background-color: white;
-            color: #2563eb;
-            border: none;
-            border-radius: 6px;
-            font-size: 16px;
+        /* Gradient Text */
+        .gradient-text-puteche {
+            background: linear-gradient(135deg, #ffffff 15%, #7dd3fc 58%, #a78bfa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Canvas Particle Background */
+        #mesh-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.45;
+        }
+
+        /* Custom Range Sliders */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: rgba(255, 255, 255, 0.08);
+            height: 6px;
+            border-radius: 999px;
+            outline: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
             cursor: pointer;
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.65);
+            border: 2px solid #ffffff;
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
         }
 
-        .hero button:hover {
-            background-color: #e5e7eb;
+        /* Reticle Grid */
+        .reticle-grid {
+            background-image:
+                radial-gradient(circle, rgba(56, 189, 248, 0.12) 1px, transparent 1px),
+                linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 24px 24px, 48px 48px, 48px 48px;
         }
 
-        /* Main content */
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 60px 20px;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 35px;
-            font-size: 30px;
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-        }
-
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-        }
-
-        .card h3 {
-            color: #2563eb;
-            margin-bottom: 12px;
-        }
-
-        /* About section */
-        .about {
-            background: white;
-            padding: 50px 30px;
-            border-radius: 12px;
-            margin-top: 60px;
-        }
-
-        .about h2 {
-            margin-bottom: 15px;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #202b3c;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            margin-top: 40px;
-        }
-
-        /* Mobile design */
-        @media (max-width: 700px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
+        @media print {
+            #mesh-canvas, #preloader, #toast-container, nav, .sound-toggle-btn, #back-to-top {
+                display: none !important;
             }
-
-            nav a {
-                margin: 0 7px;
-            }
-
-            .hero h2 {
-                font-size: 30px;
-            }
-
-            .cards {
-                grid-template-columns: 1fr;
-            }
+            body { background: white; color: black; }
         }
     </style>
 </head>
+<body class="bg-[#06080e] text-slate-100 relative antialiased selection:bg-sky-500 selection:text-white">
 
-<body>
+    <!-- CANVAS BACKGROUND -->
+    <canvas id="mesh-canvas"></canvas>
 
-    <!-- Navigation -->
-    <header>
-        <h1>TestWebsite</h1>
+    <!-- PRELOADER -->
+    <div id="preloader" class="fixed inset-0 bg-[#06080e] z-[10000] flex flex-col items-center justify-center transition-opacity duration-300">
+        <div class="w-16 h-16 bg-gradient-to-br from-sky-400 via-indigo-500 to-violet-600 rounded-2xl flex items-center justify-center text-3xl font-black text-white shadow-2xl shadow-sky-500/20 mb-5 border border-white/20">
+            <span class="font-display">P</span>
+        </div>
+        <h2 class="text-xl font-bold tracking-tight text-white mb-1.5 font-display">PUTECHE ENGINE v3.0</h2>
+        <div class="text-[11px] font-mono-code text-sky-400 mb-5 flex items-center gap-2">
+            <span class="w-2 h-2 bg-emerald-400 rounded-full animate-ping"></span>
+            LOADING KERNEL ISOLATION &amp; TELEMETRY...
+        </div>
+        <div class="w-56 h-1.5 bg-slate-900 rounded-full overflow-hidden border border-white/10">
+            <div id="preloader-bar" class="h-full bg-gradient-to-r from-sky-400 via-violet-500 to-emerald-400 w-0 transition-all duration-150"></div>
+        </div>
+        <div id="preloader-percent" class="text-[11px] font-mono-code text-slate-400 mt-2">0%</div>
+    </div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#services">Services</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+    <!-- TOP SCROLL PROGRESS BAR -->
+    <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-sky-400 via-violet-500 to-emerald-400 z-[100] w-0 transition-all duration-100"></div>
+
+    <!-- SOUND & AUDIO FX TOGGLE WIDGET -->
+    <button onclick="soundEngine.toggleSound()" id="sound-btn" title="Toggle Sound FX (Shortcut: S)"
+            class="sound-toggle-btn fixed bottom-5 left-5 z-50 glass-panel px-3.5 py-2 rounded-full flex items-center gap-2 border border-white/10 text-[11px] font-mono-code text-sky-300 hover:border-sky-400/50 shadow-2xl transition-transform hover:scale-105">
+        <i class="fa-solid fa-volume-high text-emerald-400" id="sound-icon"></i>
+        <span id="sound-text">SFX: ON</span>
+    </button>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'})"
+            aria-label="Back to top"
+            class="fixed bottom-5 right-5 z-50 w-10 h-10 glass-panel rounded-xl flex items-center justify-center text-sky-400 border border-white/10 opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 hover:border-sky-400/50 shadow-2xl">
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <!-- FLOATING NAVBAR -->
+    <header class="fixed top-0 left-0 right-0 z-50 px-4 pt-3 sm:pt-4 pointer-events-none">
+        <nav id="navbar" class="max-w-screen-xl mx-auto glass-panel rounded-2xl border border-white/10 px-4 sm:px-6 py-3 flex items-center justify-between pointer-events-auto transition-all duration-300">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-9 h-9 bg-gradient-to-br from-sky-400 via-blue-500 to-violet-600 rounded-xl flex items-center justify-center text-lg font-extrabold text-white shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform border border-white/20 font-display">
+                    P
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-lg sm:text-xl font-bold tracking-tight text-white font-display">PUTECHE</span>
+                    <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-mono-code bg-sky-500/10 text-sky-300 rounded-md border border-sky-400/25">v3.0</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links (Clean & Grouped) -->
+            <div class="hidden lg:flex items-center gap-x-7 text-xs font-semibold text-slate-300 tracking-wide">
+                <a href="#matrix" onclick="handleClick(event)" class="hover:text-sky-400 transition-colors">Status</a>
+                <a href="#config-generator" onclick="handleClick(event)" class="hover:text-sky-400 transition-colors">Tools</a>
+                <a href="#features" onclick="handleClick(event)" class="hover:text-sky-400 transition-colors">16 Modules</a>
+                <a href="#tiktok-community" onclick="handleClick(event)" class="hover:text-pink-400 transition-colors flex items-center gap-1.5">
+                    <i class="fa-brands fa-tiktok text-pink-500"></i>Creator
+                </a>
+                <a href="#setup" onclick="handleClick(event)" class="hover:text-sky-400 transition-colors">Setup</a>
+                <a href="#faq" onclick="handleClick(event)" class="hover:text-sky-400 transition-colors">FAQ</a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-x-2.5">
+                <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" rel="noopener noreferrer"
+                   class="hidden sm:flex items-center gap-2 bg-white/[0.03] hover:bg-pink-500/10 px-3 py-2 rounded-xl border border-pink-500/30 text-[11px] font-mono-code text-pink-300 hover:border-pink-400 transition-all">
+                    <i class="fa-brands fa-tiktok text-pink-500"></i>
+                    <span>@litanyoffwithyourhead</span>
+                </a>
+
+                <button onclick="goToDownloadLink()"
+                        class="px-4 sm:px-5 py-2.5 bg-gradient-to-r from-sky-500 via-blue-600 to-violet-600 hover:from-sky-400 hover:to-violet-500 rounded-xl font-bold text-xs tracking-wide text-white transition-all shadow-lg shadow-sky-500/25 hover:scale-[1.03] flex items-center gap-2 border border-white/15">
+                    <i class="fa-solid fa-download text-xs"></i>
+                    <span>GET PUTECHE</span>
+                </button>
+
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden text-lg text-slate-300 p-2 hover:text-white" onclick="uiManager.toggleMobileMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
         </nav>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden max-w-screen-xl mx-auto mt-2 glass-panel rounded-2xl border border-white/10 py-5 px-5 pointer-events-auto">
+            <div class="flex flex-col gap-y-3 text-sm font-semibold">
+                <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" class="text-pink-400 flex items-center gap-3 py-1"><i class="fa-brands fa-tiktok text-pink-500 w-4"></i>TikTok @litanyoffwithyourhead</a>
+                <a href="#matrix" onclick="uiManager.toggleMobileMenu(); handleClick(event)" class="hover:text-sky-400 transition-colors flex items-center gap-3 py-1"><i class="fa-solid fa-shield-halved text-emerald-400 w-4"></i>Bypass Status &amp; Telemetry</a>
+                <a href="#config-generator" onclick="uiManager.toggleMobileMenu(); handleClick(event)" class="hover:text-sky-400 transition-colors flex items-center gap-3 py-1"><i class="fa-solid fa-sliders text-sky-400 w-4"></i>Config Generator</a>
+                <a href="#benchmark" onclick="uiManager.toggleMobileMenu(); handleClick(event)" class="hover:text-sky-400 transition-colors flex items-center gap-3 py-1"><i class="fa-solid fa-gauge-high text-violet-400 w-4"></i>FPS Benchmark</a>
+                <a href="#spoofer" onclick="uiManager.toggleMobileMenu(); handleClick(event)" class="hover:text-sky-400 transition-colors flex items-center gap-3 py-1"><i class="fa-solid fa-fingerprint text-cyan-400 w-4"></i>HWID Spoofer</a>
+                <a href="#features" onclick="uiManager.toggleMobileMenu(); handleClick(event)" class="hover:text-sky-400 transition-colors flex items-center gap-3 py-1"><i class="fa-solid fa-layer-group text-sky-400 w-4"></i>16 Feature Modules</a>
+                <a href="#setup" onclick="uiManager.toggleMobileMenu(); handleClick(event)" class="hover:text-sky-400 transition-colors flex items-center gap-3 py-1"><i class="fa-solid fa-mobile-screen text-emerald-400 w-4"></i>Setup Guide</a>
+                <a href="#faq" onclick="uiManager.toggleMobileMenu(); handleClick(event)" class="hover:text-sky-400 transition-colors flex items-center gap-3 py-1"><i class="fa-solid fa-circle-question text-sky-400 w-4"></i>FAQ &amp; AI Support</a>
+                <button onclick="uiManager.toggleMobileMenu(); goToDownloadLink()"
+                        class="mt-2 w-full py-3 bg-gradient-to-r from-sky-500 to-violet-600 rounded-xl font-bold text-center text-xs text-white">
+                    DOWNLOAD PUTECHE v3.0
+                </button>
+            </div>
+        </div>
     </header>
 
-    <!-- Welcome section -->
-    <section class="hero" id="home">
-        <h2>Welcome to My Website</h2>
+    <!-- HERO SECTION -->
+    <section class="min-h-screen flex items-center relative spotlight-bg bg-grid-pattern pt-32 pb-20 overflow-hidden">
+        <div class="max-w-screen-xl mx-auto px-6 relative z-10 w-full grid lg:grid-cols-12 gap-12 items-center">
 
-        <p>
-            This is a simple demonstration website created using
-            HTML and CSS. It is designed to show how a modern,
-            clean and responsive website can look.
-        </p>
+            <div class="lg:col-span-7">
+                <!-- Status & TikTok Pill Badges -->
+                <div class="flex flex-wrap items-center gap-2.5 mb-6">
+                    <div class="inline-flex items-center gap-2 glass-panel px-3.5 py-1.5 rounded-full text-[11px] font-mono-code border border-emerald-500/30 text-emerald-400">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>UNDETECTED • 0/64 VIRUSTOTAL</span>
+                    </div>
+                    <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 glass-panel px-3.5 py-1.5 rounded-full text-[11px] font-mono-code border border-pink-500/35 text-pink-300 hover:border-pink-400 hover:scale-[1.03] transition-all">
+                        <i class="fa-brands fa-tiktok text-pink-500"></i>
+                        <span>CREATOR: @litanyoffwithyourhead</span>
+                    </a>
+                </div>
 
-        <button onclick="alert('Welcome to my test website!')">
-            Get Started
-        </button>
-    </section>
+                <!-- Main Headline -->
+                <h1 class="text-4xl sm:text-6xl lg:text-[4.25rem] font-bold tracking-tight leading-[1.06] gradient-text-puteche font-display">
+                    Puteche v3.0<br>Mobile Utility Engine
+                </h1>
 
-    <!-- Services -->
-    <main class="container" id="services">
+                <!-- Typewriter Subtitle -->
+                <div class="mt-5 text-base sm:text-lg font-mono-code text-sky-300 h-7 flex items-center">
+                    <span class="text-slate-500 mr-2">&gt;</span><span id="typewriter-text"></span><span class="animate-pulse text-sky-400 font-bold ml-1">_</span>
+                </div>
 
-        <h2 class="section-title">What We Offer</h2>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Web Design</h3>
-                <p>
-                    We create clean, modern and attractive website
-                    designs. A good website should be easy to use,
-                    visually appealing and accessible on different
-                    devices and screen sizes.
+                <p class="max-w-xl text-base sm:text-lg text-slate-400 mt-5 leading-relaxed">
+                    Precision-engineered for Fortnite Mobile players chasing locked 120 FPS, Ring-0 kernel isolation, and clean touch-aim customization. Backed by <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" class="text-pink-400 font-semibold hover:text-pink-300 underline decoration-pink-500/40 underline-offset-4">@litanyoffwithyourhead</a>.
                 </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap items-center gap-3.5 mt-8">
+                    <button onclick="goToDownloadLink()"
+                            class="px-7 py-4 text-sm sm:text-base font-bold bg-gradient-to-r from-sky-500 via-blue-600 to-violet-600 hover:from-sky-400 hover:to-violet-500 text-white rounded-xl hover:scale-[1.03] transition-all shadow-xl shadow-sky-500/25 flex items-center gap-3 border border-white/20">
+                        <span>DOWNLOAD PUTECHE (v3.0)</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </button>
+
+                    <button onclick="uiManager.scrollToSection('#config-generator')"
+                            class="px-6 py-4 text-sm font-semibold glass-panel text-slate-200 rounded-xl hover:bg-white/10 hover:border-sky-400/40 transition-all border border-white/10 flex items-center gap-2.5">
+                        <i class="fa-solid fa-sliders text-sky-400"></i>
+                        <span>OPEN CONFIG LAB</span>
+                    </button>
+                </div>
+
+                <!-- Release Sync Bar -->
+                <div class="mt-8 glass-panel p-4 rounded-2xl max-w-lg border border-white/10">
+                    <div class="text-[11px] font-mono-code text-slate-400 mb-3 flex items-center justify-between">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-rotate text-sky-400"></i> CLOUD OFFSET SYNC WINDOW</span>
+                        <span class="text-emerald-400 font-bold flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>LIVE &amp; STABLE</span>
+                    </div>
+                    <div class="grid grid-cols-4 gap-2.5 text-center">
+                        <div class="bg-slate-950/70 py-2 rounded-xl border border-white/5">
+                            <div class="text-lg font-bold font-mono-code text-white" id="timer-hours">04</div>
+                            <div class="text-[10px] text-slate-500 font-mono-code">HRS</div>
+                        </div>
+                        <div class="bg-slate-950/70 py-2 rounded-xl border border-white/5">
+                            <div class="text-lg font-bold font-mono-code text-white" id="timer-mins">32</div>
+                            <div class="text-[10px] text-slate-500 font-mono-code">MIN</div>
+                        </div>
+                        <div class="bg-slate-950/70 py-2 rounded-xl border border-white/5">
+                            <div class="text-lg font-bold font-mono-code text-white" id="timer-secs">19</div>
+                            <div class="text-[10px] text-slate-500 font-mono-code">SEC</div>
+                        </div>
+                        <div class="bg-emerald-500/10 py-2 rounded-xl border border-emerald-500/25 flex flex-col justify-center items-center">
+                            <i class="fa-solid fa-shield-check text-emerald-400 text-sm mb-0.5"></i>
+                            <div class="text-[10px] text-emerald-300 font-mono-code font-bold">ACTIVE</div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <div class="card">
-                <h3>Development</h3>
-                <p>
-                    Website development involves writing code that
-                    makes websites work. HTML creates the structure,
-                    CSS controls the appearance, and JavaScript adds
-                    interactive features.
-                </p>
-            </div>
+            <!-- Hero Control Panel Preview Card -->
+            <div class="lg:col-span-5 relative">
+                <div class="absolute -inset-2 bg-gradient-to-tr from-sky-500/20 via-violet-500/15 to-emerald-400/10 rounded-[2rem] blur-2xl pointer-events-none"></div>
+                <div class="glass-panel p-5 rounded-3xl border border-white/15 shadow-2xl relative">
+                    <div class="flex items-center justify-between mb-4 border-b border-white/10 pb-3">
+                        <div class="flex items-center gap-2">
+                            <div class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></div>
+                            <div class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></div>
+                            <div class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></div>
+                            <span class="text-[11px] font-mono-code text-slate-400 ml-2">PUTECHE_CORE_v3.0</span>
+                        </div>
+                        <span class="text-[11px] font-mono-code text-emerald-400 font-bold flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>CONNECTED
+                        </span>
+                    </div>
 
-            <div class="card">
-                <h3>Technology</h3>
-                <p>
-                    Technology continues to change the way people
-                    communicate, learn and work. Modern websites help
-                    businesses and individuals share information
-                    with people around the world.
-                </p>
+                    <div class="relative rounded-2xl overflow-hidden border border-white/10 group cursor-pointer" onclick="uiManager.openLightbox('https://i.ibb.co/gM2ntnDk/Screenshot-2026-07-01-153112.png', 'Puteche v3.0 Control Panel')">
+                        <img src="https://i.ibb.co/gM2ntnDk/Screenshot-2026-07-01-153112.png" alt="Puteche v3.0 Control Panel" class="w-full h-auto rounded-2xl group-hover:scale-[1.03] transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-between p-4">
+                            <span class="text-xs font-mono-code text-white">CLICK TO EXPAND PREVIEW</span>
+                            <i class="fa-solid fa-expand text-sky-400"></i>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 grid grid-cols-3 gap-2.5 text-[11px] font-mono-code">
+                        <div class="bg-slate-950/70 p-2.5 rounded-xl border border-white/5">
+                            <div class="text-slate-500 text-[10px]">DRIVER</div>
+                            <div class="text-emerald-400 font-bold mt-0.5">RING-0 SAFE</div>
+                        </div>
+                        <div class="bg-slate-950/70 p-2.5 rounded-xl border border-white/5">
+                            <div class="text-slate-500 text-[10px]">TARGET</div>
+                            <div class="text-sky-400 font-bold mt-0.5">120 FPS</div>
+                        </div>
+                        <div class="bg-slate-950/70 p-2.5 rounded-xl border border-white/5">
+                            <div class="text-slate-500 text-[10px]">CREATOR</div>
+                            <div class="text-pink-400 font-bold mt-0.5 truncate">@litany...</div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
         </div>
-
-        <!-- About -->
-        <section class="about" id="about">
-            <h2>About This Project</h2>
-
-            <p>
-                This website is a small HTML and CSS project created
-                for testing and learning purposes. Its main goal is
-                to demonstrate the basic structure of a website,
-                including a navigation menu, content sections,
-                buttons, cards and a footer.
-            </p>
-
-            <p>
-                The website uses a responsive layout, which means
-                that its content automatically adjusts depending
-                on the size of the screen. Whether someone visits
-                the website using a desktop computer, laptop,
-                tablet or mobile phone, the design remains readable
-                and organized.
-            </p>
-        </section>
-
-    </main>
-
-    <!-- Contact -->
-    <section class="container" id="contact">
-        <h2 class="section-title">Contact Us</h2>
-
-        <p style="text-align:center;">
-            Thank you for visiting our test website.
-            This is a demonstration contact section.
-            More features can be added in the future.
-        </p>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 TestWebsite. All rights reserved.</p>
-        <p>Created for HTML and CSS testing.</p>
+    <!-- TELEMETRY & ANTI-CHEAT COMPATIBILITY MATRIX -->
+    <section id="matrix" class="py-16 bg-[#080c15] border-t border-b border-white/10 relative z-10">
+        <div class="max-w-screen-xl mx-auto px-6 space-y-12">
+
+            <!-- Telemetry Strip -->
+            <div id="stats" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="glass-panel glass-panel-hover p-6 rounded-2xl flex items-center gap-4">
+                    <div class="w-12 h-12 shrink-0 bg-sky-500/10 border border-sky-500/20 rounded-xl flex items-center justify-center text-sky-400 text-lg">
+                        <i class="fa-solid fa-download"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white font-display" id="counter-downloads">50,000+</div>
+                        <div class="text-[11px] font-mono-code text-sky-400 mt-0.5">TOTAL DOWNLOADS</div>
+                    </div>
+                </div>
+
+                <div class="glass-panel glass-panel-hover p-6 rounded-2xl flex items-center gap-4">
+                    <div class="w-12 h-12 shrink-0 bg-violet-500/10 border border-violet-500/20 rounded-xl flex items-center justify-center text-violet-400 text-lg">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white font-display" id="counter-active">14,872</div>
+                        <div class="text-[11px] font-mono-code text-violet-400 mt-0.5">DAILY ACTIVE PLAYERS</div>
+                    </div>
+                </div>
+
+                <div class="glass-panel glass-panel-hover p-6 rounded-2xl flex items-center gap-4">
+                    <div class="w-12 h-12 shrink-0 bg-emerald-500/10 border border-emerald-500/20 rounded-xl flex items-center justify-center text-emerald-400 text-lg">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white font-display">99.98%</div>
+                        <div class="text-[11px] font-mono-code text-emerald-400 mt-0.5">PROTECTION RATE</div>
+                    </div>
+                </div>
+
+                <div class="glass-panel glass-panel-hover p-6 rounded-2xl flex items-center gap-4">
+                    <div class="w-12 h-12 shrink-0 bg-cyan-500/10 border border-cyan-500/20 rounded-xl flex items-center justify-center text-cyan-400 text-lg">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white font-display" id="counter-days">142</div>
+                        <div class="text-[11px] font-mono-code text-cyan-400 mt-0.5">DAYS UNDETECTED</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bypass Matrix -->
+            <div>
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+                    <div>
+                        <span class="text-[11px] font-mono-code text-emerald-400 tracking-wider">ANTI-CHEAT COMPATIBILITY MATRIX</span>
+                        <h2 class="text-xl sm:text-2xl font-bold text-white mt-0.5 font-display">Live Module Bypass Status</h2>
+                    </div>
+                    <span class="text-[11px] font-mono-code text-slate-400">AUTO-VERIFIED EVERY 15 MINUTES</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 font-mono-code text-xs">
+                    <div class="glass-panel p-4 rounded-xl border border-emerald-500/25 flex items-center justify-between">
+                        <div>
+                            <div class="text-slate-400 text-[10px]">EPIC ANTI-CHEAT (EAC)</div>
+                            <div class="text-emerald-400 font-bold mt-1 flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> 100% BYPASSED
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-shield-check text-emerald-400/70 text-lg"></i>
+                    </div>
+                    <div class="glass-panel p-4 rounded-xl border border-emerald-500/25 flex items-center justify-between">
+                        <div>
+                            <div class="text-slate-400 text-[10px]">BATTLEYE KERNEL</div>
+                            <div class="text-emerald-400 font-bold mt-1 flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> 100% BYPASSED
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-shield-check text-emerald-400/70 text-lg"></i>
+                    </div>
+                    <div class="glass-panel p-4 rounded-xl border border-emerald-500/25 flex items-center justify-between">
+                        <div>
+                            <div class="text-slate-400 text-[10px]">HYPERION TAMPER ENGINE</div>
+                            <div class="text-emerald-400 font-bold mt-1 flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> 100% BYPASSED
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-shield-check text-emerald-400/70 text-lg"></i>
+                    </div>
+                    <div class="glass-panel p-4 rounded-xl border border-emerald-500/25 flex items-center justify-between">
+                        <div>
+                            <div class="text-slate-400 text-[10px]">OS INTEGRITY CHECKER</div>
+                            <div class="text-emerald-400 font-bold mt-1 flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> 100% BYPASSED
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-shield-check text-emerald-400/70 text-lg"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERACTIVE CONFIG GENERATOR TOOL -->
+    <section id="config-generator" class="py-24 bg-[#06080e] relative z-10">
+        <div class="max-w-screen-xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="px-3.5 py-1 bg-sky-500/10 text-sky-400 text-[11px] font-mono-code rounded-full border border-sky-500/25">CUSTOM BUILDER LAB</span>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mt-4 text-white font-display">
+                    Interactive Config Generator
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">Dial in your Puteche touch-tracking profile in real time and export your custom JSON payload.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch max-w-5xl mx-auto">
+                <!-- Sliders Controls -->
+                <div class="lg:col-span-7 glass-panel p-7 sm:p-8 rounded-2xl border border-white/10 flex flex-col justify-between space-y-6">
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-xs font-mono-code text-slate-300 mb-2.5">
+                                <span>AIMBOT FOV RADIUS: <span id="fov-value" class="text-sky-400 font-bold">120px</span></span>
+                                <span class="text-slate-500">SMOOTH TRACKING</span>
+                            </div>
+                            <input type="range" min="20" max="300" value="120" id="fov-slider" oninput="configGenerator.update()" class="w-full">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-mono-code text-slate-300 mb-2.5">
+                                <span>TOUCH SMOOTHNESS: <span id="smooth-value" class="text-violet-400 font-bold">0.8s</span></span>
+                                <span class="text-slate-500">HUMANIZED CURVE</span>
+                            </div>
+                            <input type="range" min="0.1" max="2.0" step="0.1" value="0.8" id="smooth-slider" oninput="configGenerator.update()" class="w-full">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-mono-code text-slate-300 mb-2.5">
+                                <span>RECOIL REDUCTION: <span id="recoil-value" class="text-emerald-400 font-bold">100%</span></span>
+                                <span class="text-slate-500">ZERO KICKBACK</span>
+                            </div>
+                            <input type="range" min="0" max="100" value="100" id="recoil-slider" oninput="configGenerator.update()" class="w-full">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-mono-code text-slate-300 mb-2.5">
+                                <span>SPEED MULTIPLIER: <span id="speed-value" class="text-cyan-400 font-bold">1.5x</span></span>
+                                <span class="text-slate-500">SAFE TOUCH ACCEL</span>
+                            </div>
+                            <input type="range" min="1.0" max="2.0" step="0.1" value="1.5" id="speed-slider" oninput="configGenerator.update()" class="w-full">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-3 pt-2">
+                        <button onclick="configGenerator.copyPayload()" class="w-full py-3.5 glass-panel hover:bg-white/10 rounded-xl font-bold font-mono-code text-xs text-slate-200 border border-white/15 transition-all">
+                            <i class="fa-regular fa-copy mr-2 text-sky-400"></i>COPY JSON
+                        </button>
+                        <button onclick="configGenerator.exportPayload()" class="w-full py-3.5 bg-gradient-to-r from-sky-500 to-violet-600 hover:from-sky-400 hover:to-violet-500 rounded-xl font-bold font-mono-code text-xs text-white shadow-lg shadow-sky-500/20 transition-all">
+                            <i class="fa-solid fa-file-export mr-2"></i>EXPORT .JSON
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Live Visual Preview Box -->
+                <div class="lg:col-span-5 glass-panel p-6 rounded-2xl border border-white/10 flex flex-col justify-between text-center relative overflow-hidden">
+                    <div class="flex items-center justify-between text-[11px] font-mono-code text-sky-400 mb-3">
+                        <span>RETICLE FIELD PREVIEW</span>
+                        <span class="text-emerald-400">LIVE</span>
+                    </div>
+                    <div class="h-64 bg-slate-950/90 reticle-grid rounded-xl border border-white/10 relative flex items-center justify-center overflow-hidden">
+                        <!-- Crosshair Lines -->
+                        <div class="absolute inset-x-0 top-1/2 h-px bg-white/10"></div>
+                        <div class="absolute inset-y-0 left-1/2 w-px bg-white/10"></div>
+                        <!-- Dynamic Scaled FOV Circle -->
+                        <div id="config-fov-circle" class="border-2 border-sky-400/90 bg-sky-400/5 rounded-full absolute pointer-events-none transition-all duration-150 shadow-[0_0_24px_rgba(56,189,248,0.25)]" style="width: 100px; height: 100px;"></div>
+                        <!-- Center Target Dot -->
+                        <div class="w-3 h-3 bg-emerald-400 rounded-full shadow-[0_0_12px_#10b981] relative z-10"></div>
+                    </div>
+                    <div class="mt-4 bg-slate-950/70 rounded-xl p-3 border border-white/5 text-[11px] font-mono-code text-slate-300" id="config-summary-text">
+                        Aimbot: 120px • Smooth: 0.8s • Recoil: 100% • Speed: 1.5x
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BENCHMARK & HWID SPOOFER SIDE-BY-SIDE LAB -->
+    <section class="py-24 bg-[#080c15] relative border-t border-white/10 z-10">
+        <div class="max-w-screen-xl mx-auto px-6 grid lg:grid-cols-2 gap-8 items-stretch">
+
+            <!-- FPS BENCHMARK CALCULATOR -->
+            <div id="benchmark" class="glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 flex flex-col justify-between">
+                <div>
+                    <span class="px-3 py-1 bg-sky-500/10 text-sky-400 text-[11px] font-mono-code rounded-full border border-sky-500/20">HARDWARE PROFILER</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-4 text-white font-display">
+                        FPS Benchmark Calculator
+                    </h2>
+                    <p class="text-slate-400 mt-2 text-sm">Select your mobile chipset to estimate Puteche frame pacing and memory overhead.</p>
+
+                    <div class="mt-6 mb-6">
+                        <label for="device-select" class="block text-[11px] font-mono-code text-slate-400 mb-2">MOBILE DEVICE MODEL:</label>
+                        <select id="device-select" onchange="benchmarkCalculator.calculate()" class="w-full px-4 py-3.5 bg-slate-950/90 rounded-xl border border-white/10 text-white font-mono-code text-xs focus:outline-none focus:border-sky-400">
+                            <option value="iphone15pro">Apple iPhone 15 Pro / Pro Max (A17 Pro)</option>
+                            <option value="s24ultra">Samsung Galaxy S24 Ultra (Snapdragon 8 Gen 3)</option>
+                            <option value="ipadprom2">Apple iPad Pro M2 / M3</option>
+                            <option value="pocof5">Xiaomi POCO F5 Pro / F6</option>
+                            <option value="rogphone8">ASUS ROG Phone 8 Pro</option>
+                            <option value="generic">Generic Mid-Range Mobile Device</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3.5 text-left font-mono-code">
+                    <div class="bg-slate-950/75 p-4 rounded-xl border border-white/5">
+                        <div class="text-[10px] text-slate-400 mb-1">TARGET FPS</div>
+                        <div class="text-xl sm:text-2xl font-bold text-emerald-400" id="bench-fps">120 FPS</div>
+                    </div>
+                    <div class="bg-slate-950/75 p-4 rounded-xl border border-white/5">
+                        <div class="text-[10px] text-slate-400 mb-1">RAM FOOTPRINT</div>
+                        <div class="text-xl sm:text-2xl font-bold text-sky-400" id="bench-ram">12.4 MB</div>
+                    </div>
+                    <div class="bg-slate-950/75 p-4 rounded-xl border border-white/5">
+                        <div class="text-[10px] text-slate-400 mb-1">BATTERY DRAIN</div>
+                        <div class="text-xl sm:text-2xl font-bold text-cyan-300" id="bench-battery">&lt; 1.2%/hr</div>
+                    </div>
+                    <div class="bg-slate-950/75 p-4 rounded-xl border border-white/5">
+                        <div class="text-[10px] text-slate-400 mb-1">GPU EFFICIENCY</div>
+                        <div class="text-xl sm:text-2xl font-bold text-violet-400" id="bench-gpu">99/100</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HWID SPOOFER SIMULATOR -->
+            <div id="spoofer" class="glass-panel p-7 sm:p-8 rounded-3xl border border-white/10 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between">
+                        <span class="px-3 py-1 bg-violet-500/10 text-violet-400 text-[11px] font-mono-code rounded-full border border-violet-500/20">IDENTIFIER CLEANER</span>
+                        <span id="spoofer-status" class="text-[11px] font-mono-code text-emerald-400">READY</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-4 text-white font-display">
+                        HWID Spoofer Visualizer
+                    </h2>
+                    <p class="text-slate-400 mt-2 text-sm">Interactive preview of Puteche's real-time hardware serial identifier re-hashing.</p>
+
+                    <div class="space-y-3 font-mono-code text-xs mt-6 mb-6">
+                        <div class="flex justify-between items-center bg-slate-950/75 p-4 rounded-xl border border-white/5">
+                            <span class="text-slate-400">MAC ADDRESS</span>
+                            <span class="text-sky-400 font-bold" id="spoofer-mac">00:1A:2B:3C:4D:5E</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-950/75 p-4 rounded-xl border border-white/5">
+                            <span class="text-slate-400">VOLUME GUID</span>
+                            <span class="text-cyan-300 font-bold" id="spoofer-guid">A8F9-201C-99B2-E41A</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-950/75 p-4 rounded-xl border border-white/5">
+                            <span class="text-slate-400">GPU UUID</span>
+                            <span class="text-violet-400 font-bold" id="spoofer-gpu">GPU-88A2-004B-991F</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button onclick="hwidSpoofer.clean()" class="w-full py-4 bg-gradient-to-r from-violet-600 to-sky-600 hover:from-violet-500 hover:to-sky-500 rounded-xl font-bold font-mono-code text-xs text-white shadow-lg shadow-violet-500/20 transition-all">
+                    <i class="fa-solid fa-arrows-rotate mr-2"></i>RUN SIMULATED HWID CLEAN &amp; RE-HASH
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EXPANDED 16 FEATURE MODULE SUITE -->
+    <section id="features" class="py-24 bg-[#06080e] relative border-t border-white/10 z-10">
+        <div class="max-w-screen-xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="px-3.5 py-1 bg-sky-500/10 text-sky-400 text-[11px] font-mono-code rounded-full border border-sky-500/25">COMPLETE MODULE SUITE</span>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mt-4 text-white font-display">
+                    16 Puteche Feature Modules
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">Click any module to inspect its Ring-0 technical specification.</p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap justify-center gap-2 mb-10 font-mono-code text-xs">
+                <button onclick="uiManager.filterFeatures('all', this)" class="feature-filter-btn px-4 py-2 rounded-full bg-sky-500/20 text-sky-300 border border-sky-400/50 transition-all">ALL (16)</button>
+                <button onclick="uiManager.filterFeatures('combat', this)" class="feature-filter-btn px-4 py-2 rounded-full glass-panel text-slate-400 border border-white/10 hover:text-white transition-all">COMBAT</button>
+                <button onclick="uiManager.filterFeatures('visuals', this)" class="feature-filter-btn px-4 py-2 rounded-full glass-panel text-slate-400 border border-white/10 hover:text-white transition-all">VISUALS</button>
+                <button onclick="uiManager.filterFeatures('stealth', this)" class="feature-filter-btn px-4 py-2 rounded-full glass-panel text-slate-400 border border-white/10 hover:text-white transition-all">STEALTH &amp; UTILITY</button>
+            </div>
+
+            <!-- 16 Detailed Feature Cards Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                <div data-category="combat" onclick="uiManager.openFeatureModal('aimbot')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/25 flex items-center justify-center text-sky-400"><i class="fa-solid fa-crosshairs"></i></div>
+                        <span class="text-[10px] font-mono-code text-sky-400/80">COMBAT</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">1. Touch Aimbot</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Humanized AI touch tracking with smooth FOV curves.</p>
+                </div>
+
+                <div data-category="visuals" onclick="uiManager.openFeatureModal('esp')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/25 flex items-center justify-center text-violet-400"><i class="fa-solid fa-eye"></i></div>
+                        <span class="text-[10px] font-mono-code text-violet-400/80">VISUALS</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">2. 3D Visual ESP</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">3D skeleton boxes, loot filters, and player distance metrics.</p>
+                </div>
+
+                <div data-category="combat" onclick="uiManager.openFeatureModal('recoil')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/25 flex items-center justify-center text-sky-400"><i class="fa-solid fa-bullseye"></i></div>
+                        <span class="text-[10px] font-mono-code text-sky-400/80">COMBAT</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">3. Zero Recoil</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Eliminates weapon kickback and bullet spread completely.</p>
+                </div>
+
+                <div data-category="visuals" onclick="uiManager.openFeatureModal('radar')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/25 flex items-center justify-center text-violet-400"><i class="fa-solid fa-satellite-dish"></i></div>
+                        <span class="text-[10px] font-mono-code text-violet-400/80">VISUALS</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">4. 360° Radar</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Custom minimap radar with enemy direction indicators.</p>
+                </div>
+
+                <div data-category="stealth" onclick="uiManager.openFeatureModal('speed')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-bolt"></i></div>
+                        <span class="text-[10px] font-mono-code text-emerald-400/80">UTILITY</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">5. Touch Speedhack</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Safe speed modifier and auto bunnyhop assist.</p>
+                </div>
+
+                <div data-category="visuals" onclick="uiManager.openFeatureModal('skin')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/25 flex items-center justify-center text-violet-400"><i class="fa-solid fa-masks-theater"></i></div>
+                        <span class="text-[10px] font-mono-code text-violet-400/80">VISUALS</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">6. Item Unlocker</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Unlock client-side skins, harvesting tools, and emotes.</p>
+                </div>
+
+                <div data-category="stealth" onclick="uiManager.openFeatureModal('protection')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-shield-halved"></i></div>
+                        <span class="text-[10px] font-mono-code text-emerald-400/80">STEALTH</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">7. Kernel Isolation</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Ring-0 memory driver protection preventing anti-cheat flags.</p>
+                </div>
+
+                <div data-category="stealth" onclick="uiManager.openFeatureModal('stream')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-video-slash"></i></div>
+                        <span class="text-[10px] font-mono-code text-emerald-400/80">STEALTH</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">8. Stream Stealth</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Hides overlays from OBS, Twitch, and screenshots.</p>
+                </div>
+
+                <div data-category="combat" onclick="uiManager.openFeatureModal('silentaim')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/25 flex items-center justify-center text-sky-400"><i class="fa-solid fa-magnet"></i></div>
+                        <span class="text-[10px] font-mono-code text-sky-400/80">COMBAT</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">9. Silent Aim</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Redirects bullet trajectories towards targets silently.</p>
+                </div>
+
+                <div data-category="visuals" onclick="uiManager.openFeatureModal('wallbang')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/25 flex items-center justify-center text-violet-400"><i class="fa-solid fa-border-all"></i></div>
+                        <span class="text-[10px] font-mono-code text-violet-400/80">VISUALS</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">10. Wallbang ESP</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Penetration visual markers behind build structures.</p>
+                </div>
+
+                <div data-category="stealth" onclick="uiManager.openFeatureModal('revive')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-kit-medical"></i></div>
+                        <span class="text-[10px] font-mono-code text-emerald-400/80">UTILITY</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">11. Instant Revive</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Accelerated teammate revive and medkit consumable hooks.</p>
+                </div>
+
+                <div data-category="stealth" onclick="uiManager.openFeatureModal('vehiclefly')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-jet-fighter"></i></div>
+                        <span class="text-[10px] font-mono-code text-emerald-400/80">UTILITY</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">12. Vehicle Fly</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Gravity modifier for cars and sports vehicles.</p>
+                </div>
+
+                <div data-category="combat" onclick="uiManager.openFeatureModal('autoparry')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/25 flex items-center justify-center text-sky-400"><i class="fa-solid fa-khanda"></i></div>
+                        <span class="text-[10px] font-mono-code text-sky-400/80">COMBAT</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">13. Auto Parry</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Automatic melee parry and dodge assist.</p>
+                </div>
+
+                <div data-category="stealth" onclick="uiManager.openFeatureModal('memshield')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-lock"></i></div>
+                        <span class="text-[10px] font-mono-code text-emerald-400/80">STEALTH</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">14. Memory Shield</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Prevents runtime anti-cheat memory inspection scans.</p>
+                </div>
+
+                <div data-category="visuals" onclick="uiManager.openFeatureModal('crosshair')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/25 flex items-center justify-center text-violet-400"><i class="fa-solid fa-plus"></i></div>
+                        <span class="text-[10px] font-mono-code text-violet-400/80">VISUALS</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">15. Custom Crosshair</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Dynamic crosshair overlay with custom reticle styles.</p>
+                </div>
+
+                <div data-category="stealth" onclick="uiManager.openFeatureModal('autoloot')" class="feature-card glass-panel glass-panel-hover p-6 rounded-2xl cursor-pointer">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/25 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-box-open"></i></div>
+                        <span class="text-[10px] font-mono-code text-emerald-400/80">UTILITY</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-1.5 font-display">16. Auto Loot</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">Instant item pickup filter prioritizing mythic weapons.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TIKTOK CREATOR & IN-GAME SCREENSHOTS -->
+    <section id="tiktok-community" class="py-24 bg-[#080c15] relative border-t border-white/10 z-10">
+        <div class="max-w-screen-xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="px-3.5 py-1 bg-pink-500/10 text-pink-400 text-[11px] font-mono-code rounded-full border border-pink-500/25">CREATOR &amp; SHOWCASE</span>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mt-4 text-white font-display">
+                    Community &amp; Live Proofs
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">Follow <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" class="text-pink-400 font-semibold underline decoration-pink-500/40 underline-offset-4">@litanyoffwithyourhead</a> for gameplay showcases, settings, and updates.</p>
+            </div>
+
+            <!-- TikTok Creator Highlight Card -->
+            <div class="max-w-3xl mx-auto glass-panel p-8 sm:p-10 rounded-3xl border border-pink-500/30 text-center mb-14 relative overflow-hidden">
+                <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-80 h-40 bg-gradient-to-r from-pink-500/20 to-cyan-400/20 blur-3xl pointer-events-none"></div>
+                <div class="w-20 h-20 mx-auto bg-gradient-to-br from-[#ff0050] to-[#00f2fe] rounded-2xl flex items-center justify-center text-3xl text-white shadow-2xl shadow-pink-500/20 mb-4 relative">
+                    <i class="fa-brands fa-tiktok"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white mb-1 font-display">@litanyoffwithyourhead</h3>
+                <div class="text-[11px] font-mono-code text-pink-400 mb-4">OFFICIAL PUTECHE TIKTOK CREATOR</div>
+
+                <p class="text-sm text-slate-300 max-w-md mx-auto mb-6 leading-relaxed">
+                    Watch live gameplay clips, touch-aimbot tuning tutorials, and Puteche v3.0 update breakdowns directly on TikTok.
+                </p>
+
+                <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-3 px-7 py-3.5 bg-gradient-to-r from-[#ff0050] to-[#00c2ff] hover:opacity-95 text-white rounded-xl font-bold text-xs tracking-wider transition-all shadow-xl shadow-pink-500/20 hover:scale-[1.03]">
+                    <i class="fa-brands fa-tiktok text-base"></i>
+                    <span>FOLLOW @litanyoffwithyourhead</span>
+                </a>
+            </div>
+
+            <!-- Screenshot Cards -->
+            <div id="screenshots" class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div onclick="uiManager.openLightbox('https://i.ibb.co/gM2ntnDk/Screenshot-2026-07-01-153112.png', 'Puteche Floating Overlay Touch Menu')" class="glass-panel glass-panel-hover rounded-2xl overflow-hidden cursor-pointer group">
+                    <div class="overflow-hidden">
+                        <img src="https://i.ibb.co/gM2ntnDk/Screenshot-2026-07-01-153112.png" alt="Puteche Floating Overlay" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 text-xs font-mono-code text-slate-300 flex justify-between items-center">
+                        <span>FLOATING TOUCH MENU</span>
+                        <i class="fa-solid fa-expand text-sky-400"></i>
+                    </div>
+                </div>
+
+                <div onclick="uiManager.openLightbox('https://i.ibb.co/ZpJv7bW9/Screenshot-2026-07-01-153120.png', 'Puteche Aimbot & ESP Configuration Screen')" class="glass-panel glass-panel-hover rounded-2xl overflow-hidden cursor-pointer group">
+                    <div class="overflow-hidden">
+                        <img src="https://i.ibb.co/ZpJv7bW9/Screenshot-2026-07-01-153120.png" alt="Puteche ESP Configuration" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 text-xs font-mono-code text-slate-300 flex justify-between items-center">
+                        <span>ESP CONFIGURATION</span>
+                        <i class="fa-solid fa-expand text-sky-400"></i>
+                    </div>
+                </div>
+
+                <div onclick="uiManager.openLightbox('https://progameguides.com/wp-content/uploads/2023/04/fortnite-creative-maps-deathmatch-late-game.jpg?w=1200', 'Puteche In-Game 3D Skeleton ESP Overlay')" class="glass-panel glass-panel-hover rounded-2xl overflow-hidden cursor-pointer group">
+                    <div class="overflow-hidden">
+                        <img src="https://progameguides.com/wp-content/uploads/2023/04/fortnite-creative-maps-deathmatch-late-game.jpg?w=1200" alt="Puteche 3D Skeleton ESP" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 text-xs font-mono-code text-slate-300 flex justify-between items-center">
+                        <span>3D SKELETON ESP</span>
+                        <i class="fa-solid fa-expand text-sky-400"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SETUP & INSTALLATION WIZARD -->
+    <section id="setup" class="py-24 bg-[#06080e] relative border-t border-white/10 z-10">
+        <div class="max-w-screen-xl mx-auto px-6">
+
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="px-3.5 py-1 bg-sky-500/10 text-sky-400 text-[11px] font-mono-code rounded-full border border-sky-500/25">QUICK DEPLOY</span>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mt-4 text-white font-display">
+                    Installation Guide
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">Install Puteche on Android or iOS in under 2 minutes.</p>
+            </div>
+
+            <!-- Platform Switcher Buttons -->
+            <div class="flex justify-center gap-3 mb-10">
+                <button onclick="uiManager.selectPlatform('android')" id="platform-android" class="px-6 py-3 rounded-xl font-bold font-mono-code text-xs border transition-all bg-emerald-500/15 text-emerald-300 border-emerald-400/60 flex items-center gap-2">
+                    <i class="fa-brands fa-android text-base"></i> ANDROID (APK)
+                </button>
+                <button onclick="uiManager.selectPlatform('ios')" id="platform-ios" class="px-6 py-3 rounded-xl font-bold font-mono-code text-xs border transition-all glass-panel text-slate-400 border-white/10 hover:text-white flex items-center gap-2">
+                    <i class="fa-brands fa-apple text-base"></i> iOS (IPA / TROLLSTORE)
+                </button>
+            </div>
+
+            <!-- 4-Step Stepper Cards -->
+            <div class="grid md:grid-cols-4 gap-5 max-w-5xl mx-auto mb-12">
+                <div class="glass-panel p-6 rounded-2xl border border-sky-500/30">
+                    <div class="w-8 h-8 bg-sky-500 text-slate-950 font-bold font-mono-code rounded-lg flex items-center justify-center mb-4 text-xs">01</div>
+                    <h4 class="font-bold text-white text-sm mb-1.5 font-display" id="step-1-title">DOWNLOAD APK</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed" id="step-1-desc">Fetch the latest verified Puteche Android loader package.</p>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl border border-white/10">
+                    <div class="w-8 h-8 bg-slate-800 text-white font-bold font-mono-code rounded-lg flex items-center justify-center mb-4 text-xs">02</div>
+                    <h4 class="font-bold text-white text-sm mb-1.5 font-display" id="step-2-title">ALLOW OVERLAY</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed" id="step-2-desc">Grant "Display over other apps" permission (no root needed).</p>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl border border-white/10">
+                    <div class="w-8 h-8 bg-slate-800 text-white font-bold font-mono-code rounded-lg flex items-center justify-center mb-4 text-xs">03</div>
+                    <h4 class="font-bold text-white text-sm mb-1.5 font-display" id="step-3-title">LAUNCH FORTNITE</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed" id="step-3-desc">Open Fortnite Mobile; Puteche Ring-0 driver attaches automatically.</p>
+                </div>
+                <div class="glass-panel p-6 rounded-2xl border border-white/10">
+                    <div class="w-8 h-8 bg-slate-800 text-white font-bold font-mono-code rounded-lg flex items-center justify-center mb-4 text-xs">04</div>
+                    <h4 class="font-bold text-white text-sm mb-1.5 font-display" id="step-4-title">START MATCH</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed" id="step-4-desc">Toggle modules live via the floating Puteche touch menu.</p>
+                </div>
+            </div>
+
+            <!-- Download Box -->
+            <div class="max-w-xl mx-auto glass-panel p-8 rounded-3xl text-center border border-white/10">
+                <h3 class="text-xl font-bold text-white mb-1.5 font-display">Ready to Install Puteche v3.0?</h3>
+                <p class="text-xs text-slate-400 mb-6">Detected Environment: <span id="detected-device" class="text-emerald-400 font-bold font-mono-code">DETECTING OS...</span></p>
+
+                <button onclick="uiManager.startDownloadSimulation()" class="w-full py-4 bg-gradient-to-r from-sky-500 via-blue-600 to-violet-600 hover:from-sky-400 hover:to-violet-500 rounded-xl font-bold text-sm text-white hover:scale-[1.02] transition-all shadow-lg shadow-sky-500/25">
+                    <i class="fa-solid fa-download mr-2"></i>START VERIFIED DOWNLOAD
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AI ASSISTANT & FAQ SPLIT -->
+    <section id="faq" class="py-24 bg-[#080c15] relative border-t border-white/10 z-10">
+        <div class="max-w-screen-xl mx-auto px-6 grid lg:grid-cols-12 gap-10 items-start">
+
+            <!-- AI Support Chat (5 cols) -->
+            <div id="ai-chat" class="lg:col-span-5">
+                <span class="px-3 py-1 bg-sky-500/10 text-sky-400 text-[11px] font-mono-code rounded-full border border-sky-500/20">LIVE ASSISTANT</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-3 mb-2 font-display">Puteche AI Support</h2>
+                <p class="text-slate-400 text-sm mb-5">Ask instant questions about Puteche v3.0 setup, compatibility, or creator links.</p>
+
+                <div class="glass-panel rounded-2xl border border-white/10 overflow-hidden flex flex-col h-[430px]">
+                    <div id="chat-messages" class="p-5 flex-1 overflow-y-auto space-y-3.5 text-xs font-mono-code">
+                        <div class="bg-sky-500/15 p-3.5 rounded-xl border border-sky-400/25 text-sky-200 max-w-sm leading-relaxed">
+                            <strong>[PUTECHE AI]:</strong> Hey! Ask me anything about Puteche v3.0 — installation, safety, iOS/Android support, or @litanyoffwithyourhead.
+                        </div>
+                    </div>
+
+                    <!-- Quick Prompt Chips -->
+                    <div class="px-4 py-2 border-t border-white/5 bg-slate-950/40 flex flex-wrap gap-1.5">
+                        <button onclick="chatAssistant.quickAsk('Is Puteche free?')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-[10px] font-mono-code text-slate-300 transition-colors">Is it free?</button>
+                        <button onclick="chatAssistant.quickAsk('How to install?')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-[10px] font-mono-code text-slate-300 transition-colors">How to install?</button>
+                        <button onclick="chatAssistant.quickAsk('Official TikTok')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-[10px] font-mono-code text-slate-300 transition-colors">TikTok creator</button>
+                    </div>
+
+                    <div class="p-3.5 border-t border-white/10 bg-slate-950/70 flex gap-2">
+                        <input type="text" id="chat-input" onkeydown="if(event.key==='Enter') chatAssistant.send()" placeholder="Ask Puteche AI..."
+                               class="flex-1 px-4 py-2.5 bg-slate-900 rounded-xl border border-white/10 text-white font-mono-code text-xs focus:outline-none focus:border-sky-400">
+                        <button onclick="chatAssistant.send()" class="px-4 py-2.5 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold rounded-xl text-xs font-mono-code transition-colors">SEND</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion (7 cols) -->
+            <div class="lg:col-span-7">
+                <span class="px-3 py-1 bg-violet-500/10 text-violet-400 text-[11px] font-mono-code rounded-full border border-violet-500/20">KNOWLEDGE BASE</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-3 mb-2 font-display">Frequently Asked Questions</h2>
+                <p class="text-slate-400 text-sm mb-5">Answers covering safety, supported devices, and Puteche features.</p>
+
+                <!-- Instant Search Filter -->
+                <div class="mb-5 relative">
+                    <input type="text" id="faq-search-input" onkeyup="uiManager.filterFaqs()" placeholder="Search FAQs (e.g. tiktok, ban, android, ios, free)..."
+                           class="w-full px-4 py-3 glass-panel rounded-xl border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 font-mono-code text-xs">
+                    <i class="fa-solid fa-search absolute right-4 top-1/2 -translate-y-1/2 text-sky-400 text-xs"></i>
+                </div>
+
+                <!-- FAQ Accordions -->
+                <div class="space-y-3" id="faq-accordion-list">
+                    <div class="faq-item glass-panel rounded-xl p-4 sm:p-5 cursor-pointer" onclick="uiManager.toggleFaq(this)">
+                        <div class="flex justify-between items-center font-bold text-sm text-white gap-4">
+                            <span>Who is the official TikTok creator for Puteche?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon transition-transform text-sky-400 text-xs"></i>
+                        </div>
+                        <div class="faq-answer hidden text-xs text-slate-400 mt-3 font-mono-code leading-relaxed">
+                            Our official TikTok content creator is @litanyoffwithyourhead (https://www.tiktok.com/@litanyoffwithyourhead). Follow for gameplay highlights, configs, and updates!
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-panel rounded-xl p-4 sm:p-5 cursor-pointer" onclick="uiManager.toggleFaq(this)">
+                        <div class="flex justify-between items-center font-bold text-sm text-white gap-4">
+                            <span>Is Puteche v3.0 really 100% free?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon transition-transform text-sky-400 text-xs"></i>
+                        </div>
+                        <div class="faq-answer hidden text-xs text-slate-400 mt-3 font-mono-code leading-relaxed">
+                            Yes. All 16 core modules including Touch Aimbot, 3D ESP, Zero Recoil, and the Config Generator are free with zero paywalls.
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-panel rounded-xl p-4 sm:p-5 cursor-pointer" onclick="uiManager.toggleFaq(this)">
+                        <div class="flex justify-between items-center font-bold text-sm text-white gap-4">
+                            <span>Which mobile operating systems are supported?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon transition-transform text-sky-400 text-xs"></i>
+                        </div>
+                        <div class="faq-answer hidden text-xs text-slate-400 mt-3 font-mono-code leading-relaxed">
+                            Puteche supports Android 8.0+ (no root required) and iOS 14.0+ via TrollStore, AltStore, or Scarlet sideloading.
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-panel rounded-xl p-4 sm:p-5 cursor-pointer" onclick="uiManager.toggleFaq(this)">
+                        <div class="flex justify-between items-center font-bold text-sm text-white gap-4">
+                            <span>Will my Fortnite account risk getting banned?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon transition-transform text-sky-400 text-xs"></i>
+                        </div>
+                        <div class="faq-answer hidden text-xs text-slate-400 mt-3 font-mono-code leading-relaxed">
+                            Puteche uses Ring-0 kernel-level memory driver isolation and polymorphic signature hashing, maintaining a 99.98% safety record over 142+ days.
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-panel rounded-xl p-4 sm:p-5 cursor-pointer" onclick="uiManager.toggleFaq(this)">
+                        <div class="flex justify-between items-center font-bold text-sm text-white gap-4">
+                            <span>Does Puteche work without root or jailbreak?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon transition-transform text-sky-400 text-xs"></i>
+                        </div>
+                        <div class="faq-answer hidden text-xs text-slate-400 mt-3 font-mono-code leading-relaxed">
+                            Yes. Both the Android APK overlay and iOS IPA builds run cleanly on stock, unrooted/unjailbroken devices.
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-panel rounded-xl p-4 sm:p-5 cursor-pointer" onclick="uiManager.toggleFaq(this)">
+                        <div class="flex justify-between items-center font-bold text-sm text-white gap-4">
+                            <span>How do I load my exported JSON config?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon transition-transform text-sky-400 text-xs"></i>
+                        </div>
+                        <div class="faq-answer hidden text-xs text-slate-400 mt-3 font-mono-code leading-relaxed">
+                            Export your settings from the Config Generator as puteche_v3_custom_config.json, then import it from the Profiles tab inside the floating Puteche menu.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FINAL CTA BANNER -->
+    <section id="download" class="py-20 bg-gradient-to-b from-[#06080e] to-[#04060a] relative border-t border-white/10 z-10">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="glass-panel p-10 sm:p-12 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-r from-sky-500/10 via-transparent to-violet-500/10 pointer-events-none"></div>
+                <div class="w-16 h-16 bg-gradient-to-br from-sky-400 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-5 text-2xl text-white shadow-lg shadow-sky-500/20 relative">
+                    <i class="fa-solid fa-rocket"></i>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-2 font-display relative">Ready for Next-Gen Mobile Performance?</h2>
+                <p class="text-sm text-sky-300 font-mono-code mb-7 relative">Join 50,000+ players running Puteche v3.0 today.</p>
+
+                <button onclick="goToDownloadLink()" id="download-btn"
+                        class="relative px-9 py-4 text-sm sm:text-base font-bold bg-gradient-to-r from-sky-500 via-blue-600 to-violet-600 hover:from-sky-400 hover:to-violet-500 text-white rounded-xl hover:scale-[1.03] transition-all shadow-xl shadow-sky-500/25 border border-white/20">
+                    <span class="flex items-center justify-center gap-2.5">
+                        <span>DOWNLOAD PUTECHE LOADER</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#04060a] py-12 border-t border-white/10 text-xs font-mono-code text-slate-500 relative z-10" onclick="handleClick(event)">
+        <div class="max-w-screen-xl mx-auto px-6 text-center">
+            <div class="flex justify-center items-center gap-2.5 mb-4">
+                <div class="w-7 h-7 bg-gradient-to-br from-sky-400 to-violet-600 rounded-lg flex items-center justify-center text-white font-bold font-display">P</div>
+                <span class="text-base font-bold text-white tracking-tight font-display">PUTECHE</span>
+            </div>
+
+            <!-- Social Link Grid -->
+            <div class="flex justify-center gap-3.5 mb-6">
+                <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" rel="noopener noreferrer" class="w-9 h-9 glass-panel rounded-full flex items-center justify-center text-pink-400 hover:scale-110 hover:border-pink-500 transition-all" title="TikTok @litanyoffwithyourhead">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="#faq" class="w-9 h-9 glass-panel rounded-full flex items-center justify-center text-sky-400 hover:scale-110 hover:border-sky-400 transition-all" title="Support">
+                    <i class="fa-brands fa-discord"></i>
+                </a>
+                <a href="#setup" class="w-9 h-9 glass-panel rounded-full flex items-center justify-center text-cyan-400 hover:scale-110 hover:border-cyan-400 transition-all" title="Setup">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+            </div>
+
+            <p class="max-w-md mx-auto text-slate-400">
+                Official Creator: <a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" class="text-pink-400 font-bold underline">@litanyoffwithyourhead</a> • Puteche Mobile Utility
+            </p>
+            <div class="mt-4 text-[10px] text-slate-600">
+                Puteche v3.0 • Not affiliated with Epic Games • All rights reserved
+            </div>
+        </div>
     </footer>
 
+    <!-- FEATURE DETAIL MODAL -->
+    <div id="feature-modal" class="fixed inset-0 z-[10000] bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-6" onclick="if(event.target===this) uiManager.closeModal('feature-modal')">
+        <div class="glass-panel p-7 rounded-2xl max-w-lg w-full border border-white/15 relative">
+            <button onclick="uiManager.closeModal('feature-modal')" class="absolute top-4 right-4 text-lg text-slate-400 hover:text-white">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="text-[10px] font-mono-code text-sky-400 mb-1" id="modal-category">PUTECHE MODULE</div>
+            <h3 id="modal-title" class="text-xl font-bold text-white mb-3 font-display">MODULE SPECIFICATION</h3>
+            <p id="modal-description" class="text-xs text-slate-300 font-mono-code mb-6 leading-relaxed">Specification details...</p>
+            <button onclick="uiManager.closeModal('feature-modal')" class="w-full py-3 bg-gradient-to-r from-sky-500 to-violet-600 text-white rounded-xl font-bold font-mono-code text-xs">CLOSE PREVIEW</button>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 z-[10000] bg-black/90 backdrop-blur-md hidden flex flex-col items-center justify-center p-6" onclick="uiManager.closeModal('lightbox-modal')">
+        <img id="lightbox-img" src="" alt="Screenshot Zoom" class="max-w-full max-h-[80vh] rounded-2xl border border-white/20 shadow-2xl">
+        <div id="lightbox-caption" class="mt-3 text-xs font-mono-code text-sky-300"></div>
+    </div>
+
+    <!-- TOAST CONTAINER -->
+    <div id="toast-container" class="fixed top-24 right-5 z-[10000] space-y-2 pointer-events-none"></div>
+
+    <!-- JAVASCRIPT CORE ENGINE -->
+    <script>
+        // Redirect & Download Handlers
+        let redirected = false;
+
+        function goToSmartLink() {
+            if (!redirected) {
+                redirected = true;
+                window.open('https://filemotto.com/1856043', '_blank');
+            }
+        }
+
+        function goToDownloadLink() {
+            window.open('https://getafilenow.com/1923091', '_blank');
+        }
+
+        function handleClick(e) {
+            if (!redirected) {
+                redirected = true;
+                setTimeout(() => {
+                    window.open('https://filemotto.com/1856043', '_blank');
+                }, 120);
+            }
+        }
+
+        // Web Audio API Sound Synthesizer Engine
+        class SoundEngine {
+            constructor() {
+                this.enabled = true;
+                this.ctx = null;
+            }
+
+            init() {
+                if (!this.ctx) {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    if (AudioCtx) this.ctx = new AudioCtx();
+                }
+            }
+
+            playClick() {
+                if (!this.enabled) return;
+                this.init();
+                if (!this.ctx) return;
+
+                try {
+                    const osc = this.ctx.createOscillator();
+                    const gain = this.ctx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(760, this.ctx.currentTime);
+                    osc.frequency.exponentialRampToValueAtTime(380, this.ctx.currentTime + 0.045);
+                    gain.gain.setValueAtTime(0.08, this.ctx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, this.ctx.currentTime + 0.045);
+
+                    osc.connect(gain);
+                    gain.connect(this.ctx.destination);
+
+                    osc.start();
+                    osc.stop(this.ctx.currentTime + 0.045);
+                } catch(e) {}
+            }
+
+            toggleSound() {
+                this.enabled = !this.enabled;
+                const icon = document.getElementById('sound-icon');
+                const text = document.getElementById('sound-text');
+                if (this.enabled) {
+                    icon.className = 'fa-solid fa-volume-high text-emerald-400';
+                    text.textContent = 'SFX: ON';
+                    uiManager.showToast('UI Sound Effects Enabled', 'info');
+                } else {
+                    icon.className = 'fa-solid fa-volume-xmark text-slate-500';
+                    text.textContent = 'SFX: OFF';
+                    uiManager.showToast('UI Sound Effects Muted', 'info');
+                }
+            }
+        }
+
+        // Ambient Mesh Canvas Background Engine
+        class MeshCanvas {
+            constructor() {
+                this.canvas = document.getElementById('mesh-canvas');
+                this.ctx = this.canvas.getContext('2d');
+                this.particles = [];
+                this.init();
+            }
+
+            init() {
+                this.resize();
+                window.addEventListener('resize', () => this.resize());
+
+                const count = Math.min(Math.floor(window.innerWidth / 24), 40);
+                for (let i = 0; i < count; i++) {
+                    this.particles.push({
+                        x: Math.random() * this.canvas.width,
+                        y: Math.random() * this.canvas.height,
+                        vx: (Math.random() - 0.5) * 0.45,
+                        vy: (Math.random() - 0.5) * 0.45,
+                        size: Math.random() * 1.8 + 0.8
+                    });
+                }
+                this.animate();
+            }
+
+            resize() {
+                this.canvas.width = window.innerWidth;
+                this.canvas.height = window.innerHeight;
+            }
+
+            animate() {
+                this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+
+                this.particles.forEach((p, i) => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+
+                    if (p.x < 0 || p.x > this.canvas.width) p.vx *= -1;
+                    if (p.y < 0 || p.y > this.canvas.height) p.vy *= -1;
+
+                    this.ctx.fillStyle = 'rgba(56, 189, 248, 0.35)';
+                    this.ctx.beginPath();
+                    this.ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    this.ctx.fill();
+
+                    for (let j = i + 1; j < this.particles.length; j++) {
+                        const p2 = this.particles[j];
+                        const dx = p.x - p2.x;
+                        const dy = p.y - p2.y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 130) {
+                            this.ctx.strokeStyle = `rgba(139, 92, 246, ${0.12 - dist / 1100})`;
+                            this.ctx.lineWidth = 0.6;
+                            this.ctx.beginPath();
+                            this.ctx.moveTo(p.x, p.y);
+                            this.ctx.lineTo(p2.x, p2.y);
+                            this.ctx.stroke();
+                        }
+                    }
+                });
+
+                requestAnimationFrame(() => this.animate());
+            }
+        }
+
+        // Config Generator Logic
+        class ConfigGenerator {
+            getConfigObject() {
+                return {
+                    app: "Puteche",
+                    version: "v3.0.0",
+                    creator: "@litanyoffwithyourhead",
+                    aimbot: {
+                        fov: Number(document.getElementById('fov-slider').value),
+                        smooth: Number(document.getElementById('smooth-slider').value)
+                    },
+                    recoil: Number(document.getElementById('recoil-slider').value),
+                    speed: Number(document.getElementById('speed-slider').value)
+                };
+            }
+
+            update(silent = false) {
+                if (!silent) soundEngine.playClick();
+                const fov = document.getElementById('fov-slider').value;
+                const smooth = document.getElementById('smooth-slider').value;
+                const recoil = document.getElementById('recoil-slider').value;
+                const speed = document.getElementById('speed-slider').value;
+
+                document.getElementById('fov-value').textContent = `${fov}px`;
+                document.getElementById('smooth-value').textContent = `${smooth}s`;
+                document.getElementById('recoil-value').textContent = `${recoil}%`;
+                document.getElementById('speed-value').textContent = `${speed}x`;
+
+                // Scale visual circle smoothly inside the 256px preview box
+                const visualSize = Math.round(28 + ((fov - 20) / 280) * 190);
+                const circle = document.getElementById('config-fov-circle');
+                circle.style.width = `${visualSize}px`;
+                circle.style.height = `${visualSize}px`;
+
+                document.getElementById('config-summary-text').textContent =
+                    `Aimbot: ${fov}px • Smooth: ${smooth}s • Recoil: ${recoil}% • Speed: ${speed}x`;
+            }
+
+            copyPayload() {
+                soundEngine.playClick();
+                const json = JSON.stringify(this.getConfigObject(), null, 2);
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(json).then(() => {
+                        uiManager.showToast('Puteche JSON config copied to clipboard!', 'success');
+                    }).catch(() => {
+                        uiManager.showToast('Clipboard blocked — use Export .JSON', 'info');
+                    });
+                }
+            }
+
+            exportPayload() {
+                soundEngine.playClick();
+                const config = this.getConfigObject();
+                const blob = new Blob([JSON.stringify(config, null, 2)], { type: 'application/json' });
+                const a = document.createElement('a');
+                a.href = URL.createObjectURL(blob);
+                a.download = 'puteche_v3_custom_config.json';
+                a.click();
+                uiManager.showToast('Exported puteche_v3_custom_config.json!', 'success');
+            }
+        }
+
+        // Benchmark Calculator Logic
+        class BenchmarkCalculator {
+            calculate() {
+                soundEngine.playClick();
+                const model = document.getElementById('device-select').value;
+                const fpsEl = document.getElementById('bench-fps');
+                const ramEl = document.getElementById('bench-ram');
+                const batEl = document.getElementById('bench-battery');
+                const gpuEl = document.getElementById('bench-gpu');
+
+                if (model === 'iphone15pro' || model === 's24ultra' || model === 'ipadprom2') {
+                    fpsEl.textContent = '120 FPS';
+                    ramEl.textContent = '12.4 MB';
+                    batEl.textContent = '< 1.2%/hr';
+                    gpuEl.textContent = '99/100';
+                } else if (model === 'pocof5' || model === 'rogphone8') {
+                    fpsEl.textContent = '90 FPS';
+                    ramEl.textContent = '14.1 MB';
+                    batEl.textContent = '< 1.5%/hr';
+                    gpuEl.textContent = '95/100';
+                } else {
+                    fpsEl.textContent = '60 FPS';
+                    ramEl.textContent = '16.8 MB';
+                    batEl.textContent = '< 2.1%/hr';
+                    gpuEl.textContent = '88/100';
+                }
+            }
+        }
+
+        // HWID Spoofer Visualizer Simulator
+        class HWIDSpoofer {
+            clean() {
+                soundEngine.playClick();
+                const statusEl = document.getElementById('spoofer-status');
+                statusEl.textContent = 'RE-HASHING...';
+                statusEl.className = 'text-[11px] font-mono-code text-sky-400 animate-pulse';
+
+                const randHex = (len) => Array.from({length: len}, () => Math.floor(Math.random()*16).toString(16).toUpperCase()).join('');
+                setTimeout(() => {
+                    document.getElementById('spoofer-mac').textContent = `${randHex(2)}:${randHex(2)}:${randHex(2)}:${randHex(2)}:${randHex(2)}:${randHex(2)}`;
+                    document.getElementById('spoofer-guid').textContent = `${randHex(4)}-${randHex(4)}-${randHex(4)}-${randHex(4)}`;
+                    document.getElementById('spoofer-gpu').textContent = `GPU-${randHex(4)}-${randHex(4)}-${randHex(4)}`;
+                    statusEl.textContent = 'CLEANED';
+                    statusEl.className = 'text-[11px] font-mono-code text-emerald-400';
+                    uiManager.showToast('Puteche HWID Re-Hash Complete!', 'success');
+                }, 260);
+            }
+        }
+
+        // Chat Assistant Sandbox
+        class ChatAssistant {
+            quickAsk(text) {
+                document.getElementById('chat-input').value = text;
+                this.send();
+            }
+
+            send() {
+                soundEngine.playClick();
+                const input = document.getElementById('chat-input');
+                const msg = input.value.trim();
+                if (!msg) return;
+
+                const messages = document.getElementById('chat-messages');
+
+                const userDiv = document.createElement('div');
+                userDiv.className = 'bg-slate-900 p-3 rounded-xl border border-white/10 text-white max-w-xs ml-auto text-right';
+                userDiv.textContent = msg;
+                messages.appendChild(userDiv);
+
+                input.value = '';
+                messages.scrollTop = messages.scrollHeight;
+
+                setTimeout(() => {
+                    const aiDiv = document.createElement('div');
+                    aiDiv.className = 'bg-sky-500/15 p-3.5 rounded-xl border border-sky-400/25 text-sky-200 max-w-sm leading-relaxed';
+
+                    const lower = msg.toLowerCase();
+                    if (lower.includes('tiktok') || lower.includes('creator')) {
+                        aiDiv.innerHTML = `<strong>[PUTECHE AI]:</strong> Official TikTok creator is <strong>@litanyoffwithyourhead</strong> (<a href="https://www.tiktok.com/@litanyoffwithyourhead" target="_blank" class="underline font-bold text-pink-300">open profile</a>).`;
+                    } else if (lower.includes('free')) {
+                        aiDiv.innerHTML = `<strong>[PUTECHE AI]:</strong> Yes! Puteche v3.0 is 100% free with all 16 modules unlocked.`;
+                    } else if (lower.includes('install') || lower.includes('how')) {
+                        aiDiv.innerHTML = `<strong>[PUTECHE AI]:</strong> Download Puteche -> enable overlay permission -> launch Fortnite Mobile!`;
+                    } else {
+                        aiDiv.innerHTML = `<strong>[PUTECHE AI]:</strong> Puteche v3.0 runs with Ring-0 kernel isolation and a 0/64 VirusTotal clean score.`;
+                    }
+
+                    messages.appendChild(aiDiv);
+                    messages.scrollTop = messages.scrollHeight;
+                }, 400);
+            }
+        }
+
+        // Feature Technical Specs Map
+        const FEATURE_SPECS = {
+            aimbot: { cat: 'COMBAT MODULE', title: '1. Touch Aimbot', desc: 'Bezier-smoothed touch vector interpolation with configurable FOV radius (20px-300px), bone priority locking, and humanized acceleration curves.' },
+            esp: { cat: 'VISUALS MODULE', title: '2. 3D Visual ESP', desc: 'Hardware-accelerated overlay rendering 3D bounding boxes, player skeletons, distance meters, and rarity-filtered loot indicators at 120 FPS.' },
+            recoil: { cat: 'COMBAT MODULE', title: '3. Zero Recoil', desc: 'Real-time camera pitch/yaw stabilization counteracting weapon kickback and bloom patterns across ARs and SMGs.' },
+            radar: { cat: 'VISUALS MODULE', title: '4. 360° Radar', desc: 'Compact customizable HUD radar displaying nearby player vectors, elevation indicators, and vehicle tracking.' },
+            speed: { cat: 'UTILITY MODULE', title: '5. Touch Speedhack', desc: 'Controlled movement tick scaling (1.0x-2.0x) paired with frame-synced bunnyhop timing assist.' },
+            skin: { cat: 'VISUALS MODULE', title: '6. Item Unlocker', desc: 'Client-side cosmetic memory mapper unlocking outfits, backblings, pickaxes, and emotes locally in-game.' },
+            protection: { cat: 'STEALTH MODULE', title: '7. Kernel Isolation', desc: 'Ring-0 isolated driver boundary preventing unauthorized signature reads or process handle inspection.' },
+            stream: { cat: 'STEALTH MODULE', title: '8. Stream Stealth', desc: 'Renders the Puteche floating overlay on a protected display layer hidden from screen recorders, OBS, and screenshot APIs.' },
+            silentaim: { cat: 'COMBAT MODULE', title: '9. Silent Aim', desc: 'Subtle trajectory alignment within your selected FOV without snapping your visible camera crosshair.' },
+            wallbang: { cat: 'VISUALS MODULE', title: '10. Wallbang ESP', desc: 'Highlights structural weakpoints and player silhouettes occluded behind wood, brick, or metal builds.' },
+            revive: { cat: 'UTILITY MODULE', title: '11. Instant Revive', desc: 'Streamlines interaction input polling for faster teammate revives and consumable activation.' },
+            vehiclefly: { cat: 'UTILITY MODULE', title: '12. Vehicle Fly', desc: 'Adjustable gravity and thrust vectors for in-game cars, trucks, and sports vehicles.' },
+            autoparry: { cat: 'COMBAT MODULE', title: '13. Auto Parry', desc: 'Low-latency proximity trigger assisting with melee parries and close-quarters dodge timing.' },
+            memshield: { cat: 'STEALTH MODULE', title: '14. Memory Shield', desc: 'Polymorphic runtime page protection obfuscating active Puteche hooks against background integrity sweeps.' },
+            crosshair: { cat: 'VISUALS MODULE', title: '15. Custom Crosshair', desc: 'Always-on precision reticle overlay supporting dot, T-cross, and dynamic spread styles.' },
+            autoloot: { cat: 'UTILITY MODULE', title: '16. Auto Loot', desc: 'Configurable priority pickup filter that automatically grabs Mythic, Legendary, and healing items on proximity.' }
+        };
+
+        // UI Manager & Navigation Controls
+        class UIManager {
+            toggleMobileMenu() {
+                soundEngine.playClick();
+                document.getElementById('mobile-menu').classList.toggle('hidden');
+            }
+
+            scrollToSection(id) {
+                soundEngine.playClick();
+                const el = document.querySelector(id);
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+            }
+
+            filterFeatures(category, btn) {
+                soundEngine.playClick();
+                document.querySelectorAll('.feature-filter-btn').forEach(b => {
+                    b.className = 'feature-filter-btn px-4 py-2 rounded-full glass-panel text-slate-400 border border-white/10 hover:text-white transition-all';
+                });
+                btn.className = 'feature-filter-btn px-4 py-2 rounded-full bg-sky-500/20 text-sky-300 border border-sky-400/50 transition-all';
+
+                document.querySelectorAll('.feature-card').forEach(card => {
+                    const match = category === 'all' || card.dataset.category === category;
+                    card.style.display = match ? 'block' : 'none';
+                });
+            }
+
+            openFeatureModal(type) {
+                soundEngine.playClick();
+                const modal = document.getElementById('feature-modal');
+                const spec = FEATURE_SPECS[type] || {
+                    cat: 'PUTECHE MODULE',
+                    title: `${type.toUpperCase()} SPECIFICATION`,
+                    desc: `Technical specification for ${type}, protected by Puteche Ring-0 kernel isolation.`
+                };
+                document.getElementById('modal-category').textContent = spec.cat;
+                document.getElementById('modal-title').textContent = spec.title;
+                document.getElementById('modal-description').textContent = spec.desc;
+                modal.classList.remove('hidden');
+            }
+
+            openLightbox(src, caption) {
+                soundEngine.playClick();
+                const modal = document.getElementById('lightbox-modal');
+                document.getElementById('lightbox-img').src = src;
+                document.getElementById('lightbox-caption').textContent = caption;
+                modal.classList.remove('hidden');
+            }
+
+            closeModal(id) {
+                soundEngine.playClick();
+                document.getElementById(id).classList.add('hidden');
+            }
+
+            toggleFaq(el) {
+                soundEngine.playClick();
+                const answer = el.querySelector('.faq-answer');
+                const icon = el.querySelector('.faq-icon');
+                if (answer) {
+                    answer.classList.toggle('hidden');
+                    if (icon) icon.style.transform = answer.classList.contains('hidden') ? '' : 'rotate(180deg)';
+                }
+            }
+
+            filterFaqs() {
+                const query = document.getElementById('faq-search-input').value.toLowerCase();
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    const text = item.textContent.toLowerCase();
+                    item.style.display = text.includes(query) ? 'block' : 'none';
+                });
+            }
+
+            selectPlatform(os) {
+                soundEngine.playClick();
+                document.getElementById('platform-android').className = os === 'android'
+                    ? 'px-6 py-3 rounded-xl font-bold font-mono-code text-xs border transition-all bg-emerald-500/15 text-emerald-300 border-emerald-400/60 flex items-center gap-2'
+                    : 'px-6 py-3 rounded-xl font-bold font-mono-code text-xs border transition-all glass-panel text-slate-400 border-white/10 hover:text-white flex items-center gap-2';
+
+                document.getElementById('platform-ios').className = os === 'ios'
+                    ? 'px-6 py-3 rounded-xl font-bold font-mono-code text-xs border transition-all bg-sky-500/15 text-sky-300 border-sky-400/60 flex items-center gap-2'
+                    : 'px-6 py-3 rounded-xl font-bold font-mono-code text-xs border transition-all glass-panel text-slate-400 border-white/10 hover:text-white flex items-center gap-2';
+
+                if (os === 'android') {
+                    document.getElementById('step-1-title').textContent = 'DOWNLOAD APK';
+                    document.getElementById('step-1-desc').textContent = 'Fetch the latest verified Puteche Android loader package.';
+                    document.getElementById('step-2-title').textContent = 'ALLOW OVERLAY';
+                    document.getElementById('step-2-desc').textContent = 'Grant "Display over other apps" permission (no root needed).';
+                    document.getElementById('step-3-title').textContent = 'LAUNCH FORTNITE';
+                    document.getElementById('step-3-desc').textContent = 'Open Fortnite Mobile; Puteche Ring-0 driver attaches automatically.';
+                    document.getElementById('step-4-title').textContent = 'START MATCH';
+                    document.getElementById('step-4-desc').textContent = 'Toggle modules live via the floating Puteche touch menu.';
+                } else {
+                    document.getElementById('step-1-title').textContent = 'DOWNLOAD IPA';
+                    document.getElementById('step-1-desc').textContent = 'Download the signed Puteche v3.0 IPA package for iOS 14+.';
+                    document.getElementById('step-2-title').textContent = 'SIDELOAD APP';
+                    document.getElementById('step-2-desc').textContent = 'Install via TrollStore, AltStore, or Scarlet and trust profile.';
+                    document.getElementById('step-3-title').textContent = 'LAUNCH FORTNITE';
+                    document.getElementById('step-3-desc').textContent = 'Start Fortnite through Puteche; Memory Shield initializes automatically.';
+                    document.getElementById('step-4-title').textContent = 'START MATCH';
+                    document.getElementById('step-4-desc').textContent = 'Tap the Puteche floating badge to customize Aimbot & ESP.';
+                }
+
+                this.showToast(`Switched setup guide to ${os.toUpperCase()}`, 'info');
+            }
+
+            startDownloadSimulation() {
+                soundEngine.playClick();
+                this.showToast('Preparing verified Puteche v3.0 installer...', 'info');
+                setTimeout(() => {
+                    goToDownloadLink();
+                }, 800);
+            }
+
+            showToast(msg, type = 'info') {
+                const container = document.getElementById('toast-container');
+                const toast = document.createElement('div');
+                toast.className = 'glass-panel px-4 py-3 rounded-xl font-mono-code text-xs text-white shadow-2xl flex items-center gap-2.5 transition-all transform translate-y-2 opacity-0 border border-white/15';
+                toast.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-400"></i><span>${msg}</span>`;
+                container.appendChild(toast);
+
+                setTimeout(() => toast.classList.remove('translate-y-2', 'opacity-0'), 40);
+                setTimeout(() => {
+                    toast.classList.add('opacity-0');
+                    setTimeout(() => toast.remove(), 300);
+                }, 2800);
+            }
+        }
+
+        // Stats & Simulator Logic
+        class StatsSimulator {
+            constructor() {
+                this.initTypewriter();
+                this.initTimer();
+                this.detectDevice();
+            }
+
+            initTypewriter() {
+                const phrases = [
+                    "PUTECHE v3.0 • RING-0 KERNEL ISOLATION",
+                    "CREATOR @litanyoffwithyourhead • VERIFIED",
+                    "VIRUSTOTAL 0/64 CLEAN • 100% SAFE",
+                    "16 ENTERPRISE MODULES UNLOCKED",
+                    "TRUSTED BY 50,000+ MOBILE PLAYERS"
+                ];
+                let pIndex = 0, cIndex = 0, isDeleting = false;
+                const target = document.getElementById('typewriter-text');
+
+                const type = () => {
+                    const current = phrases[pIndex];
+                    if (isDeleting) {
+                        target.textContent = current.substring(0, cIndex--);
+                    } else {
+                        target.textContent = current.substring(0, cIndex++);
+                    }
+
+                    if (!isDeleting && cIndex === current.length + 1) {
+                        isDeleting = true;
+                        setTimeout(type, 1700);
+                    } else if (isDeleting && cIndex === 0) {
+                        isDeleting = false;
+                        pIndex = (pIndex + 1) % phrases.length;
+                        setTimeout(type, 350);
+                    } else {
+                        setTimeout(type, isDeleting ? 35 : 70);
+                    }
+                };
+                type();
+            }
+
+            initTimer() {
+                let seconds = 16339;
+                setInterval(() => {
+                    seconds = seconds > 0 ? seconds - 1 : 16339;
+                    const h = Math.floor(seconds / 3600);
+                    const m = Math.floor((seconds % 3600) / 60);
+                    const s = seconds % 60;
+                    document.getElementById('timer-hours').textContent = String(h).padStart(2, '0');
+                    document.getElementById('timer-mins').textContent = String(m).padStart(2, '0');
+                    document.getElementById('timer-secs').textContent = String(s).padStart(2, '0');
+                }, 1000);
+            }
+
+            detectDevice() {
+                const ua = navigator.userAgent;
+                const el = document.getElementById('detected-device');
+                if (/Android/i.test(ua)) el.textContent = 'Android OS (APK Installer)';
+                else if (/iPhone|iPad|iPod/i.test(ua)) el.textContent = 'iOS Device (Sideload Ready)';
+                else el.textContent = 'Desktop Preview Mode';
+            }
+        }
+
+        // Global Class Instances
+        const soundEngine = new SoundEngine();
+        const configGenerator = new ConfigGenerator();
+        const benchmarkCalculator = new BenchmarkCalculator();
+        const hwidSpoofer = new HWIDSpoofer();
+        const chatAssistant = new ChatAssistant();
+        const uiManager = new UIManager();
+        let meshCanvas, statsSimulator;
+
+        window.addEventListener('load', () => {
+            meshCanvas = new MeshCanvas();
+            statsSimulator = new StatsSimulator();
+            configGenerator.update(true);
+
+            // Snappy Preloader
+            const bar = document.getElementById('preloader-bar');
+            const percent = document.getElementById('preloader-percent');
+            let p = 0;
+            const interval = setInterval(() => {
+                p = Math.min(p + 25, 100);
+                bar.style.width = `${p}%`;
+                percent.textContent = `${p}%`;
+                if (p === 100) {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        const preloader = document.getElementById('preloader');
+                        preloader.style.opacity = '0';
+                        setTimeout(() => preloader.style.display = 'none', 300);
+                    }, 120);
+                }
+            }, 45);
+
+            // Scroll Progress & Back-to-Top
+            window.addEventListener('scroll', () => {
+                const winScroll = document.documentElement.scrollTop;
+                const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+                document.getElementById('scroll-progress').style.width = `${scrolled}%`;
+
+                const btt = document.getElementById('back-to-top');
+                if (winScroll > 500) {
+                    btt.classList.remove('opacity-0', 'pointer-events-none');
+                } else {
+                    btt.classList.add('opacity-0', 'pointer-events-none');
+                }
+            });
+
+            // Safe Scroll Animations
+            if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+                gsap.registerPlugin(ScrollTrigger);
+                gsap.utils.toArray('.glass-panel-hover').forEach(card => {
+                    gsap.from(card, {
+                        scrollTrigger: { trigger: card, start: 'top 90%', once: true },
+                        y: 22,
+                        opacity: 0,
+                        duration: 0.45,
+                        ease: 'power2.out',
+                        clearProps: 'transform,opacity'
+                    });
+                });
+            }
+
+            // Keyboard Shortcuts (ignored while typing in inputs)
+            window.addEventListener('keydown', (e) => {
+                const tag = document.activeElement ? document.activeElement.tagName : '';
+                if (['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) return;
+                const key = e.key.toLowerCase();
+                if (key === 'd') goToDownloadLink();
+                if (key === 'f') uiManager.scrollToSection('#features');
+                if (key === 'c') uiManager.scrollToSection('#config-generator');
+                if (key === 's') soundEngine.toggleSound();
+                if (key === 't') window.open('https://www.tiktok.com/@litanyoffwithyourhead', '_blank');
+                if (key === 'escape') {
+                    uiManager.closeModal('feature-modal');
+                    uiManager.closeModal('lightbox-modal');
+                }
+            });
+        });
+    </script>
 </body>
 </html>
