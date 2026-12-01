@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Test Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #202b3c;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #55c2ff;
+        }
+
+        /* Hero section */
+        .hero {
+            background: linear-gradient(135deg, #2563eb, #6d28d9);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .hero button {
+            margin-top: 25px;
+            padding: 13px 28px;
+            background-color: white;
+            color: #2563eb;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background-color: #e5e7eb;
+        }
+
+        /* Main content */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        /* About section */
+        .about {
+            background: white;
+            padding: 50px 30px;
+            border-radius: 12px;
+            margin-top: 60px;
+        }
+
+        .about h2 {
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #202b3c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* Mobile design */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h1>TestWebsite</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Welcome section -->
+    <section class="hero" id="home">
+        <h2>Welcome to My Website</h2>
+
+        <p>
+            This is a simple demonstration website created using
+            HTML and CSS. It is designed to show how a modern,
+            clean and responsive website can look.
+        </p>
+
+        <button onclick="alert('Welcome to my test website!')">
+            Get Started
+        </button>
+    </section>
+
+    <!-- Services -->
+    <main class="container" id="services">
+
+        <h2 class="section-title">What We Offer</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>
+                    We create clean, modern and attractive website
+                    designs. A good website should be easy to use,
+                    visually appealing and accessible on different
+                    devices and screen sizes.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Development</h3>
+                <p>
+                    Website development involves writing code that
+                    makes websites work. HTML creates the structure,
+                    CSS controls the appearance, and JavaScript adds
+                    interactive features.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Technology</h3>
+                <p>
+                    Technology continues to change the way people
+                    communicate, learn and work. Modern websites help
+                    businesses and individuals share information
+                    with people around the world.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- About -->
+        <section class="about" id="about">
+            <h2>About This Project</h2>
+
+            <p>
+                This website is a small HTML and CSS project created
+                for testing and learning purposes. Its main goal is
+                to demonstrate the basic structure of a website,
+                including a navigation menu, content sections,
+                buttons, cards and a footer.
+            </p>
+
+            <p>
+                The website uses a responsive layout, which means
+                that its content automatically adjusts depending
+                on the size of the screen. Whether someone visits
+                the website using a desktop computer, laptop,
+                tablet or mobile phone, the design remains readable
+                and organized.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Contact -->
+    <section class="container" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+
+        <p style="text-align:center;">
+            Thank you for visiting our test website.
+            This is a demonstration contact section.
+            More features can be added in the future.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 TestWebsite. All rights reserved.</p>
+        <p>Created for HTML and CSS testing.</p>
+    </footer>
+
+</body>
+</html>
